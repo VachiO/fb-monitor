@@ -1,16 +1,70 @@
+# Project secrets and local state
 .env
+.envrc
 .history/
 config.yaml
-.venv/
-venv/
+
+# Python cache and environments
 __pycache__/
 *.py[cod]
 *$py.class
-.pytest_cache/
+.Python
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+__pypackages__/
 
+# Build and package output
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.manifest
+*.spec
+
+# Test and tooling cache
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache/
+.hypothesis/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# Local runtime data
 data/*
 !data/
 !data/sample_posts.txt
 
 profiles/*
 !profiles/
+
+# Misc local files
+*.log
+pip-log.txt
+pip-delete-this-directory.txt
+tempCodeRunnerFile.py
+.ipynb_checkpoints/
