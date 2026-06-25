@@ -1,0 +1,40 @@
+machine:
+  name: pc-01
+
+database:
+  path: data/monitor.db
+
+telegram:
+  enabled: false
+  bot_token_env: TELEGRAM_BOT_TOKEN
+  chat_id_env: TELEGRAM_CHAT_ID
+
+classifier:
+  min_area_sqm: 28.0
+  max_rent_thb: 11000
+  area_operator: ">"
+  rent_operator: <=
+
+notify:
+  matched: true
+  not_matched: false
+  missing_area: false
+  missing_rent: false
+  missing_area_and_rent: false
+  error: true
+
+runtime:
+  headless: false
+  max_posts_per_scan: 20
+  default_poll_seconds: 20
+  jitter_seconds_min: 2
+  jitter_seconds_max: 6
+
+accounts:
+  - name: fb_acc_01
+    enabled: true
+    profile_dir: profiles/fb_acc_01
+    groups:
+      - name: sample_group
+        url: https://www.facebook.com/groups/REPLACE_ME
+        poll_seconds: 20

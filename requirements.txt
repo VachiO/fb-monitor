@@ -1,0 +1,6 @@
+playwright
+PyYAML
+python-dotenv
+requests
+fastapi
+uvicorn

@@ -1,0 +1,9 @@
+services:
+  fb-monitor:
+    build: .
+    container_name: fb-monitor
+    volumes:
+      - ./data:/app/data
+      - ./profiles:/app/profiles
+      - ./config.yaml:/app/config.yaml:ro
+    restart: unless-stopped

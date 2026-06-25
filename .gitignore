@@ -1,0 +1,16 @@
+.env
+.history/
+config.yaml
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+data/*
+!data/
+!data/sample_posts.txt
+
+profiles/*
+!profiles/
